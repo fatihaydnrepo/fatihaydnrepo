@@ -1,6 +1,9 @@
 # 💫 About Me:
-Merhaba, ben Fatih , sistem izleme konusuna odaklanıyorum ve bu alanda deneyim sahibiyim. Monitoring engineering olarak çalışmalar yapıyorum. Aynı zamanda devops süreçleri ile de ilgilenmekteyim. Bu hususta da yapmış olduğum çalışmalara bu repo üzerinden erişebilirsiniz.
-
+I have been actively working in the DevOps and Monitoring fields for about 3 years. During this time, I have worked
+on various projects using advanced technologies such as Azure DevOps, Kubernetes, Docker, RabbitMQ,
+Elasticsearch, NewRelic, Jenkins, Redis, Huawei Cloud, and Microsoft Azure. Additionally, I served as a team leader
+in a small monitoring team at the company where I worked as a consultant. Throughout this period, I gained in-depth
+knowledge of infrastructure management, automation, and monitoring solutions.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fatih-aydin-rept) 
