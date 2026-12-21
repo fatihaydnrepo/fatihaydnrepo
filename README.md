@@ -1,8 +1,8 @@
 # 💫 About Me:
 Site Reliability & DevOps Engineer with 4+ years of hands-on experience running production Kubernetes, CI/CD and
-observability for regulated, high-availability environments in banking, fintech and e-invoicing.
+observability for regulated, high-availability environments.
 
-- 🛠️ **Now:** SRE at Logo Yazılım (eLogo), owning production reliability on hybrid RKE2 Kubernetes and Windows/IIS
+- 🛠️ **Now:** owning production reliability on hybrid RKE2 Kubernetes and Windows/IIS platforms
 - ☸️ **Kubernetes:** RKE2, Rancher, on-prem clusters, Helm, Harbor, Trivy, Kyverno
 - 🚀 **CI/CD & IaC:** Jenkins, Azure DevOps (multi-stage YAML), Terraform, Azure, Huawei Cloud
 - 📈 **Observability:** Dynatrace, Prometheus, Grafana, ELK, Loki, Zabbix, OpenTelemetry
