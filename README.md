@@ -1,8 +1,12 @@
 # 💫 About Me:
-DevOps engineer who builds and runs cloud infrastructure. I work with Kubernetes, Helm and Docker; CI/CD on Azure DevOps
-and Jenkins; infrastructure as code with Terraform; and Microsoft Azure and Huawei Cloud. A big part of my work is
-observability: Elasticsearch, Prometheus, Zabbix, New Relic and Application Insights, plus RabbitMQ and Redis clusters.
-As a consultant I led a small monitoring team.
+Site Reliability & DevOps Engineer with 4+ years of hands-on experience running production Kubernetes, CI/CD and
+observability for regulated, high-availability environments in banking, fintech and e-invoicing.
+
+- 🛠️ **Now:** SRE at Logo Yazılım (eLogo), owning production reliability on hybrid RKE2 Kubernetes and Windows/IIS
+- ☸️ **Kubernetes:** RKE2, Rancher, on-prem clusters, Helm, Harbor, Trivy, Kyverno
+- 🚀 **CI/CD & IaC:** Jenkins, Azure DevOps (multi-stage YAML), Terraform, Azure, Huawei Cloud
+- 📈 **Observability:** Dynatrace, Prometheus, Grafana, ELK, Loki, Zabbix, OpenTelemetry
+- 🔧 **SRE:** incident & problem management, RCA, SLA/OLA, capacity planning, on-call, DR
 
 ## 🌐 Socials:
 [![Blog](https://img.shields.io/badge/Blog-fatihayd.in-7A4A2B?logo=astro&logoColor=white)](https://fatihayd.in) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fatih-aydin-rept) 
