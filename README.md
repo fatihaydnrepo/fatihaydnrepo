@@ -4,8 +4,6 @@ and Jenkins; infrastructure as code with Terraform; and Microsoft Azure and Huaw
 observability: Elasticsearch, Prometheus, Zabbix, New Relic and Application Insights, plus RabbitMQ and Redis clusters.
 As a consultant I led a small monitoring team.
 
-Off the clock I travel, cook, explore new places and meet new people, and I write about it all on my blog.
-
 ## 🌐 Socials:
 [![Blog](https://img.shields.io/badge/Blog-fatihayd.in-7A4A2B?logo=astro&logoColor=white)](https://fatihayd.in) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fatih-aydin-rept) 
 
